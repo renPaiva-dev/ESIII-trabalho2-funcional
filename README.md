@@ -9,6 +9,18 @@ prática e no projeto anterior da equipe:
 - **Pacote B:** Biblioteca e Minicursos.
 - **Projeto anterior:** StockMaster, com uma camada web mínima criada para os testes.
 
+## 🎥 Apresentação e Vídeos de Execução
+
+* **Integrantes:** Alisson Gabriel do Nascimento, Renato de Paiva Belarmino
+
+### 1. Apresentação Online Completa (12 minutos)
+* **Vídeo da Apresentação:** [Assistir à apresentação completa da equipe](https://www.youtube.com/watch?v=wTAkrrnY_4A)
+### 2. Vídeos das Execuções Individuais (Evidências dos Testes)
+| Suíte / Projeto | Escopo | Link da Gravação |
+| :--- | :--- | :--- |
+| **Pacote A (Portal de Matrícula)** | Execução completa (`test_matricula.py` – 14/14 passed) | [Assistir execução Pacote A](https://www.youtube.com/watch?v=u6tai8lkRk4) |
+| **Pacote B (Inscrições em Minicursos)** | Execução completa (`test_inscricoes.py` – 12/12 passed) | [Assistir execução Pacote B](https://www.youtube.com/watch?v=TL6ynXsKIJU) |
+
 ## Estrutura
 
 ```
