@@ -13,8 +13,15 @@ prática e no projeto anterior da equipe:
 
 * **Integrantes:** Alisson Gabriel do Nascimento, Renato de Paiva Belarmino
 
-### 1. Apresentação Online Completa (12 minutos)
-* **Vídeo da Apresentação:** [Assistir à apresentação completa da equipe](https://www.youtube.com/watch?v=wTAkrrnY_4A)
+### 1. Apresentação Online Completa(Pacote A + B + StockMaster)
+* **Vídeo da Apresentação:** [Assistir à apresentação do Trabalho Completa](https://www.youtube.com/watch?v=wTAkrrnY_4A)
+
+### 1.1. Apresentação Pacote A
+* **Vídeo da Apresentação:** [Assistir à apresentação do Pacote A](https://youtu.be/MnRuNQl4pJk)
+  
+### 1.1. Apresentação Pacote B
+* **Vídeo da Apresentação:** [Assistir à apresentação do Pacote B](https://youtu.be/rOLvMrYki40)
+
 ### 2. Vídeos das Execuções Individuais (Evidências dos Testes)
 | Suíte / Projeto | Escopo | Link da Gravação |
 | :--- | :--- | :--- |
